@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef1"
+      },
+      "FirstName": "Priya",
+      "LastName": "Sharma",
+      "Email": "priya.sharma@novahome.test",
+      "Phone": "+91 98200 11001",
+      "MailingCity": "Mumbai",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef2"
+      },
+      "FirstName": "Arjun",
+      "LastName": "Mehta",
+      "Email": "arjun.mehta@novahome.test",
+      "Phone": "+91 98200 11002",
+      "MailingCity": "Pune",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef3"
+      },
+      "FirstName": "Sara",
+      "LastName": "Khan",
+      "Email": "sara.khan@novahome.test",
+      "Phone": "+91 98200 11003",
+      "MailingCity": "Delhi",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef4"
+      },
+      "FirstName": "Rahul",
+      "LastName": "Verma",
+      "Email": "rahul.verma@novahome.test",
+      "Phone": "+91 98200 11004",
+      "MailingCity": "Bengaluru",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef5"
+      },
+      "FirstName": "Neha",
+      "LastName": "Iyer",
+      "Email": "neha.iyer@novahome.test",
+      "Phone": "+91 98200 11005",
+      "MailingCity": "Chennai",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef6"
+      },
+      "FirstName": "Imran",
+      "LastName": "Qureshi",
+      "Email": "imran.qureshi@novahome.test",
+      "Phone": "+91 98200 11006",
+      "MailingCity": "Hyderabad",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef7"
+      },
+      "FirstName": "Emily",
+      "LastName": "Carter",
+      "Email": "emily.carter@novahome.test",
+      "Phone": "+1 415 555 0107",
+      "MailingCity": "San Francisco",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef8"
+      },
+      "FirstName": "James",
+      "LastName": "Wilson",
+      "Email": "james.wilson@novahome.test",
+      "Phone": "+1 212 555 0108",
+      "MailingCity": "New York",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef9"
+      },
+      "FirstName": "Aisha",
+      "LastName": "Rahman",
+      "Email": "aisha.rahman@novahome.test",
+      "Phone": "+44 20 7946 0109",
+      "MailingCity": "London",
+      "Description": "NovaHome sample customer (D03)"
+    },
+    {
+      "attributes": {
+        "type": "Contact",
+        "referenceId": "ContactRef10"
+      },
+      "FirstName": "Daniel",
+      "LastName": "Lopez",
+      "Email": "daniel.lopez@novahome.test",
+      "Phone": "+1 512 555 0110",
+      "MailingCity": "Austin",
+      "Description": "NovaHome sample customer (D03)"
+    }
+  ]
+}

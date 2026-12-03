@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef1"
+      },
+      "Contact__c": "@ContactRef1",
+      "Loyalty_ID__c": "NH-100001",
+      "Tier__c": "Gold",
+      "Points__c": 5235,
+      "Join_Date__c": "2026-08-15"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef2"
+      },
+      "Contact__c": "@ContactRef2",
+      "Loyalty_ID__c": "NH-100002",
+      "Tier__c": "Silver",
+      "Points__c": 1870,
+      "Join_Date__c": "2026-05-17"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef3"
+      },
+      "Contact__c": "@ContactRef3",
+      "Loyalty_ID__c": "NH-100003",
+      "Tier__c": "Bronze",
+      "Points__c": 555,
+      "Join_Date__c": "2026-02-16"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef4"
+      },
+      "Contact__c": "@ContactRef4",
+      "Loyalty_ID__c": "NH-100004",
+      "Tier__c": "Platinum",
+      "Points__c": 12640,
+      "Join_Date__c": "2025-11-18"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef5"
+      },
+      "Contact__c": "@ContactRef5",
+      "Loyalty_ID__c": "NH-100005",
+      "Tier__c": "Silver",
+      "Points__c": 1975,
+      "Join_Date__c": "2025-08-20"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef6"
+      },
+      "Contact__c": "@ContactRef6",
+      "Loyalty_ID__c": "NH-100006",
+      "Tier__c": "Bronze",
+      "Points__c": 660,
+      "Join_Date__c": "2025-05-22"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef7"
+      },
+      "Contact__c": "@ContactRef7",
+      "Loyalty_ID__c": "NH-100007",
+      "Tier__c": "Gold",
+      "Points__c": 5445,
+      "Join_Date__c": "2025-02-21"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef8"
+      },
+      "Contact__c": "@ContactRef8",
+      "Loyalty_ID__c": "NH-100008",
+      "Tier__c": "Platinum",
+      "Points__c": 12780,
+      "Join_Date__c": "2024-11-23"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef9"
+      },
+      "Contact__c": "@ContactRef9",
+      "Loyalty_ID__c": "NH-100009",
+      "Tier__c": "Bronze",
+      "Points__c": 765,
+      "Join_Date__c": "2024-08-25"
+    },
+    {
+      "attributes": {
+        "type": "Loyalty_Member__c",
+        "referenceId": "LoyaltyRef10"
+      },
+      "Contact__c": "@ContactRef10",
+      "Loyalty_ID__c": "NH-100010",
+      "Tier__c": "Silver",
+      "Points__c": 2150,
+      "Join_Date__c": "2024-05-27"
+    }
+  ]
+}

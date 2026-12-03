@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NovaHome components only. Use: sf project retrieve start --manifest manifest/novahome.xml -->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Warranty__c</members>
+        <members>Loyalty_Member__c</members>
+        <members>Shipment__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Warranty__c</members>
+        <members>Loyalty_Member__c</members>
+        <members>Shipment__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>NovaHome_Agent_Access</members>
+        <members>NovaHome_Admin</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>68.0</version>
+</Package>

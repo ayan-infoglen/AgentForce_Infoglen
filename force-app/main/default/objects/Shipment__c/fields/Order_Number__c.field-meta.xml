@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Number__c</fullName>
+    <description>Customer-facing order number, e.g. NH-ORD-10001. Customers quote it to the agent.</description>
+    <label>Order Number</label>
+    <inlineHelpText>Customer-facing order number, e.g. NH-ORD-10001. Customers quote it to the agent.</inlineHelpText>
+    <externalId>false</externalId>
+    <length>30</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

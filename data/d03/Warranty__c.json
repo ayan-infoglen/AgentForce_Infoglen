@@ -1,0 +1,184 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef1"
+      },
+      "Contact__c": "@ContactRef1",
+      "Product_Name__c": "FrostMax 500 Refrigerator",
+      "Serial_Number__c": "NH-SN-20037",
+      "Purchase_Date__c": "2025-10-29",
+      "Expiry_Date__c": "2027-10-29",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef2"
+      },
+      "Contact__c": "@ContactRef1",
+      "Product_Name__c": "CoolBreeze Split AC 1.5T",
+      "Serial_Number__c": "NH-SN-20074",
+      "Purchase_Date__c": "2025-01-02",
+      "Expiry_Date__c": "2027-01-02",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef3"
+      },
+      "Contact__c": "@ContactRef2",
+      "Product_Name__c": "AquaPure Washing Machine W7",
+      "Serial_Number__c": "NH-SN-20111",
+      "Purchase_Date__c": "2026-05-17",
+      "Expiry_Date__c": "2027-05-17",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef4"
+      },
+      "Contact__c": "@ContactRef3",
+      "Product_Name__c": "ChefPro Microwave M30",
+      "Serial_Number__c": "NH-SN-20148",
+      "Purchase_Date__c": "2025-01-12",
+      "Expiry_Date__c": "2027-01-12",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef5"
+      },
+      "Contact__c": "@ContactRef3",
+      "Product_Name__c": "DishMate Dishwasher D12",
+      "Serial_Number__c": "NH-SN-20185",
+      "Purchase_Date__c": "2026-11-03",
+      "Expiry_Date__c": "2028-11-02",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef6"
+      },
+      "Contact__c": "@ContactRef4",
+      "Product_Name__c": "HeatWave Oven H60",
+      "Serial_Number__c": "NH-SN-20222",
+      "Purchase_Date__c": "2024-09-24",
+      "Expiry_Date__c": "2026-09-24",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef7"
+      },
+      "Contact__c": "@ContactRef5",
+      "Product_Name__c": "SilentAir Air Purifier P2",
+      "Serial_Number__c": "NH-SN-20259",
+      "Purchase_Date__c": "2025-12-28",
+      "Expiry_Date__c": "2026-12-28",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef8"
+      },
+      "Contact__c": "@ContactRef5",
+      "Product_Name__c": "FrostMax 500 Refrigerator",
+      "Serial_Number__c": "NH-SN-20296",
+      "Purchase_Date__c": "2026-08-25",
+      "Expiry_Date__c": "2031-08-24",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef9"
+      },
+      "Contact__c": "@ContactRef6",
+      "Product_Name__c": "FrostMax 300 Refrigerator",
+      "Serial_Number__c": "NH-SN-20333",
+      "Purchase_Date__c": "2025-07-21",
+      "Expiry_Date__c": "2027-07-21",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef10"
+      },
+      "Contact__c": "@ContactRef7",
+      "Product_Name__c": "AquaPure Washing Machine W7",
+      "Serial_Number__c": "NH-SN-20370",
+      "Purchase_Date__c": "2024-12-18",
+      "Expiry_Date__c": "2026-12-18",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef11"
+      },
+      "Contact__c": "@ContactRef7",
+      "Product_Name__c": "ChefPro Microwave M30",
+      "Serial_Number__c": "NH-SN-20407",
+      "Purchase_Date__c": "2026-10-04",
+      "Expiry_Date__c": "2027-10-04",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef12"
+      },
+      "Contact__c": "@ContactRef8",
+      "Product_Name__c": "CoolBreeze Split AC 1.5T",
+      "Serial_Number__c": "NH-SN-20444",
+      "Purchase_Date__c": "2024-06-16",
+      "Expiry_Date__c": "2026-06-16",
+      "Status__c": "Expired"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef13"
+      },
+      "Contact__c": "@ContactRef9",
+      "Product_Name__c": "DishMate Dishwasher D12",
+      "Serial_Number__c": "NH-SN-20481",
+      "Purchase_Date__c": "2026-01-07",
+      "Expiry_Date__c": "2027-01-07",
+      "Status__c": "Active"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef14"
+      },
+      "Contact__c": "@ContactRef10",
+      "Product_Name__c": "HeatWave Oven H60",
+      "Serial_Number__c": "NH-SN-20518",
+      "Purchase_Date__c": "2026-07-06",
+      "Expiry_Date__c": "2028-07-05",
+      "Status__c": "Claimed"
+    },
+    {
+      "attributes": {
+        "type": "Warranty__c",
+        "referenceId": "WarrantyRef15"
+      },
+      "Contact__c": "@ContactRef10",
+      "Product_Name__c": "SilentAir Air Purifier P2",
+      "Serial_Number__c": "NH-SN-20555",
+      "Purchase_Date__c": "2024-12-23",
+      "Expiry_Date__c": "2026-12-23",
+      "Status__c": "Active"
+    }
+  ]
+}

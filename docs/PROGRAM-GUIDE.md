@@ -84,6 +84,9 @@ Today the program is on about **D14**. Don't skip days: the later builds reuse t
 ## D03: NovaHome data model, security & sample data ⏳ (finish this next)
 **Learn (1 h):** Trailhead *Data Modeling* + *Data Security* modules.
 
+> **Ready-made files are in this repo:** the metadata is in `force-app/`, the 50 records are in `data/d03/`, and the run steps are in [docs/D03/notes.md](D03/notes.md).
+> Deploy, import and run the restricted-user test from there. The steps below explain how the same thing is built by hand in Setup.
+
 **Build:**
 1. Object Manager → Create → **Custom Object** ×3 (tick "Allow Reports" and "Launch New Custom Tab Wizard"):
 

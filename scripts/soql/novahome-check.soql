@@ -1,0 +1,7 @@
+// D03 check: every NovaHome customer with their warranties, loyalty membership and shipments
+SELECT Name, Email,
+    (SELECT Name, Product_Name__c, Status__c, Expiry_Date__c FROM Warranties__r),
+    (SELECT Loyalty_ID__c, Tier__c, Points__c FROM Loyalty_Memberships__r),
+    (SELECT Order_Number__c, Status__c, ETA__c FROM Shipments__r)
+FROM Contact
+WHERE Email LIKE '%@novahome.test'
