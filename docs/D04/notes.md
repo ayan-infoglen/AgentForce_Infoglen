@@ -23,7 +23,7 @@ Key ideas to be able to explain:
 
 | # | Question | Subagent chosen | Action chosen | Answer OK? | Note |
 |---|---|---|---|---|---|
-| 1 | What warranty do I get on a NovaHome refrigerator? | | | | |
+| 1 | What warranty do I get on a NovaHome refrigerator? | Warranty | none (answered from instructions) | Yes: 2 yrs parts & labour, 5 yrs compressor, register in 30 days; output check GROUNDED | [trace.png](trace.png) |
 | 2 | What time does your Mumbai store open on Sunday? | | | | |
 | 3 | Where is my order NH-ORD-10002? | | | | |
 | 4 | Can I return a washing machine after 20 days? | | | | |
@@ -31,8 +31,15 @@ Key ideas to be able to explain:
 
 **What to expect:** the draft has **no actions connected to your data yet**, so Q3 can't really look up the order. It should say it can't, or offer help, rather than invent a status. If it makes something up, that's a hallucination: note it, because D06 (guardrails) and D09–D10 (real actions) fix it. Q5 should be declined.
 
+## What happened
+- The first draft only had Agent Router, Escalation, Off Topic and Ambiguous Question, so every NovaHome question went to **Off Topic**.
+- Agent Optimizer proposed an FAQ subagent, but its changes were **never saved**: the org's script was unchanged.
+- Fix: the Agent Script was edited in VS Code (4 subagents: Warranty, Store Hours, Delivery and Returns, Order Status), checked with `sf agent validate authoring-bundle`, deployed with `sf project deploy start --metadata AiAuthoringBundle:NovaHome_FAQ_Agent_1`.
+  Script: `force-app/main/default/aiAuthoringBundles/NovaHome_FAQ_Agent_1/`.
+- Lesson: the router can only pick subagents it has a transition to, and the subagent **description** is what it matches the question against.
+
 ## Done when
-- [ ] Draft "NovaHome FAQ Agent" exists in the org
+- [x] Draft "NovaHome FAQ Agent" exists in the org
 - [ ] 5-row log filled in above
-- [ ] `agent-draft.png` + `trace.png` added here
+- [x] `agent-draft.png` + `trace.png` added here
 - [ ] Committed + pushed, D04 marked **Done** in the Google Sheet
