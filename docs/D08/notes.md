@@ -33,11 +33,18 @@
    - v2 → at most 2 sentences + registration reminder.
 9. Screenshots: v1 answer → `v1.png`, v2 answer → `v2.png`.
 
-## Difference (fill in one line)
-v1 vs v2:
+## Difference
+**v1 vs v2:** v2 adds one Warranty instruction (*"Answer in at most 2 short sentences, then remind the customer to register…"*); the same question got a 5-sentence answer in v1 and a 3-sentence answer ending with the registration reminder in v2. The model followed the intent but not the exact "2 sentences" limit, so instructions guide an LLM but aren't hard rules (hard rules = Agent Script logic, D40).
+
+| v1 | v2 |
+|---|---|
+| ![v1](v1.png) | ![v2](v2.png) |
+
+In the repo: `aiAuthoringBundles/NovaHome_FAQ_Agent_1` (committed as `NovaHome_FAQ_Agent.v1`) and `aiAuthoringBundles/NovaHome_FAQ_Agent_2` (v2). Committing also **activated** the agent (the Builder now shows *Deactivate*).
+**From now on, changes go into a new version** (New Version → v3); committed versions are read-only.
 
 ## Done when
-- [ ] Two committed versions
-- [ ] One-line difference written above
-- [ ] `v1.png`, `v2.png` added here
-- [ ] Committed + pushed, D08 marked **Done** in the Google Sheet
+- [x] Two committed versions
+- [x] One-line difference written above
+- [x] `v1.png`, `v2.png` added here
+- [x] Committed + pushed · mark D08 **Done** in the Google Sheet
