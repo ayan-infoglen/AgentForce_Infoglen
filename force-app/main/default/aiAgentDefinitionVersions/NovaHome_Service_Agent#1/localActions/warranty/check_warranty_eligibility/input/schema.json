@@ -1,0 +1,14 @@
+{
+  "required" : [ ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "serialNumber" : {
+      "title" : "Serial Number",
+      "description" : "Serial number of the NovaHome appliance, printed on the product label and the invoice, for example NH-SN-20037.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType"
+}

@@ -21,6 +21,7 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D07 | Agentforce architecture: Store Hours flow action | Done |
 | D08 | The new Agentforce Builder: versions | Done |
 | D09 | BUILD: Flow & Apex as agent actions | Done |
+| D10 | BUILD: NovaHome Service Agent v1 | In progress |
 
 ## Working with this project
 
