@@ -77,14 +77,25 @@ subagent warranty:
 subagent store_hours:
     label: "Store Hours"
     description: "Answers questions about NovaHome store opening hours, store locations and holiday closures."
+    actions:
+        get_store_hours:
+            description: "Returns the opening hours of the NovaHome store in a given city. Call it whenever the customer asks when a store opens or closes."
+            inputs:
+                city: string
+                    description: "The city the customer asked about, for example Mumbai, Delhi, Bengaluru, New York or London."
+            outputs:
+                hours: string
+                    description: "Opening hours of the NovaHome store in that city, or a message starting with NO_STORE if there is no store there."
+            target: "flow://Get_Store_Hours"
     reasoning:
         instructions: ->
-            | Answer store hours questions using only this information (local time):
-              - Mumbai, Delhi and Bengaluru stores: Monday to Saturday 10am to 9pm, Sunday 11am to 7pm.
-              - New York and London stores: Monday to Saturday 9am to 8pm, Sunday 10am to 6pm.
-              - All stores are closed on 25 December and 1 January.
-              If the customer asks about a city that is not listed, say NovaHome has no store there yet and suggest ordering online with home delivery.
+            | To answer a store hours question, always call the get_store_hours action with the city the customer mentioned, and answer only from its result.
+              If the customer did not say which city, ask them first.
+              If the result starts with NO_STORE, say NovaHome has no store in that city yet and suggest ordering online with home delivery.
+              Never guess opening hours.
         actions:
+            get_store_hours: @actions.get_store_hours
+                with city=...
             go_to_escalation: @utils.transition to @subagent.escalation
 
 subagent delivery_and_returns:

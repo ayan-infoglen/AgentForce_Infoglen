@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>68.0</apiVersion>
+    <assignments>
+        <name>Set_India_Hours</name>
+        <label>Set India Hours</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>hours</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Monday to Saturday 10am to 9pm, Sunday 11am to 7pm (local time). Closed on 25 December and 1 January.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Set_US_UK_Hours</name>
+        <label>Set US / UK Hours</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>hours</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Monday to Saturday 9am to 8pm, Sunday 10am to 6pm (local time). Closed on 25 December and 1 January.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <assignments>
+        <name>Set_No_Store</name>
+        <label>Set No Store</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>hours</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>NO_STORE: NovaHome has no store in this city yet. Customers can order online with home delivery.</stringValue>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <name>Which_Store</name>
+        <label>Which Store?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Set_No_Store</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Other city</defaultConnectorLabel>
+        <rules>
+            <name>India_Store</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>MUMBAI</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>DELHI</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>BENGALURU</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>BANGALORE</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_India_Hours</targetReference>
+            </connector>
+            <label>India store</label>
+        </rules>
+        <rules>
+            <name>US_UK_Store</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>NEW YORK</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>cityUpper</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>LONDON</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Set_US_UK_Hours</targetReference>
+            </connector>
+            <label>US / UK store</label>
+        </rules>
+    </decisions>
+    <description>D07: returns NovaHome store opening hours for a city. Used as an agent action by the Store Hours subagent of NovaHome FAQ Agent.</description>
+    <environments>Default</environments>
+    <formulas>
+        <description>City name in capitals without extra spaces, so "mumbai " matches "MUMBAI".</description>
+        <name>cityUpper</name>
+        <dataType>String</dataType>
+        <expression>UPPER(TRIM({!city}))</expression>
+    </formulas>
+    <interviewLabel>Get Store Hours {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Get Store Hours</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Which_Store</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <description>City the customer asked about, e.g. Mumbai, Delhi, Bengaluru, New York, London.</description>
+        <name>city</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <description>Opening hours of the NovaHome store in that city, or a NO_STORE message.</description>
+        <name>hours</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+</Flow>

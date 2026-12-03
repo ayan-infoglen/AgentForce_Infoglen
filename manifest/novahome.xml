@@ -22,6 +22,10 @@
         <name>ExternalCredential</name>
     </types>
     <types>
+        <members>Get_Store_Hours</members>
+        <name>Flow</name>
+    </types>
+    <types>
         <members>JSONPlaceholder</members>
         <name>NamedCredential</name>
     </types>
