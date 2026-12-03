@@ -34,8 +34,13 @@ Reload Agent Builder (F5) first. Press **↻**, then ask:
 
 Screenshot the trace of #1 showing the subagent **and** the action → `trace.png`.
 
+## Result
+![Trace: Store Hours subagent → get_store_hours action (city=Mumbai) → 11am–7pm, GROUNDED](trace.png)
+
+Trace: **Store Hours** subagent → **get_store_hours** action with `city="Mumbai"` → "opens at 11am on Sunday and closes at 7pm" → output check **GROUNDED**.
+
 ## Done when
 - [x] Flow `Get_Store_Hours` deployed and tested
 - [x] Store Hours subagent has the Flow action
-- [ ] Trace screenshot showing subagent + action → `trace.png`
-- [ ] Committed + pushed, D07 marked **Done** in the Google Sheet
+- [x] Trace screenshot showing subagent + action → `trace.png`
+- [x] Committed + pushed · mark D07 **Done** in the Google Sheet

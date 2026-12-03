@@ -18,7 +18,8 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D04 | Agents vs bots vs copilots | Done |
 | D05 | Integration basics (Named Credential + callout) | Done |
 | D06 | Responsible AI: red-team + guardrails | Done |
-| D07 | Agentforce architecture: Store Hours flow action | In progress |
+| D07 | Agentforce architecture: Store Hours flow action | Done |
+| D08 | The new Agentforce Builder: versions | In progress |
 
 ## Working with this project
 
