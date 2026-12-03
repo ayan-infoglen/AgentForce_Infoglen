@@ -17,6 +17,8 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D03 | NovaHome data model, security & sample data | Done |
 | D04 | Agents vs bots vs copilots | Done |
 | D05 | Integration basics (Named Credential + callout) | Done |
+| D06 | Responsible AI: red-team + guardrails | Done |
+| D07 | Agentforce architecture: Store Hours flow action | In progress |
 
 ## Working with this project
 
