@@ -49,5 +49,5 @@ Lesson learned: *Agent Access* alone did give the data (checked: Test User has r
 - [x] NovaHome Admin assigned to me
 - [x] 50 records imported and checked: 10 Contacts, 15 Warranties (11 Active, 2 Expired, 2 Claimed), 10 Loyalty Members, 15 Shipments
 - [x] Validation rule tried: expiry before purchase → "Expiry Date must be after Purchase Date." (record blocked)
-- [ ] `restricted-before.png` and `restricted-after.png` added here
-- [ ] Committed + pushed, D03 marked **Done** in the Google Sheet
+- [x] Restricted-user test: verified in the org, see [access-check.md](access-check.md)
+- [x] Committed + pushed · mark D03 **Done** in the Google Sheet
