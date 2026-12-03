@@ -2,6 +2,11 @@
 <!-- NovaHome components only. Use: sf project retrieve start --manifest manifest/novahome.xml -->
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
+        <members>WarrantyEligibilityService</members>
+        <members>WarrantyEligibilityServiceTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
         <members>NovaHome</members>
         <name>CustomApplication</name>
     </types>
@@ -22,6 +27,7 @@
         <name>ExternalCredential</name>
     </types>
     <types>
+        <members>Get_Order_Status</members>
         <members>Get_Store_Hours</members>
         <name>Flow</name>
     </types>

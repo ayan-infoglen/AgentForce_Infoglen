@@ -1,0 +1,9 @@
+Get Order Status flow (orderNumber + email):
+NH-ORD-10002 + priya.sharma@novahome.test -> found=true, status=Shipped, eta=2026-12-05, carrier=FedEx | Order found.
+NH-ORD-10002 + PRIYA.SHARMA@NOVAHOME.TEST -> found=true, status=Shipped, eta=2026-12-05, carrier=FedEx | Order found.
+NH-ORD-10002 + arjun.mehta@novahome.test  -> found=false | No order matches that order number and email address. Ask the customer to check both.
+NH-ORD-99999 + priya.sharma@novahome.test -> found=false | No order matches that order number and email address. Ask the customer to check both.
+
+Check Warranty Eligibility (Apex) on sample data:
+NH-SN-20037 -> eligible=true, status=Active | The FrostMax 500 Refrigerator is under warranty until 10/29/2027.
+NH-SN-20074 -> eligible=true, status=Active | The CoolBreeze Split AC 1.5T is under warranty until 1/2/2027.

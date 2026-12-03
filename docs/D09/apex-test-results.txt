@@ -1,0 +1,42 @@
+﻿=== Test Results
+TEST NAME                                                                    OUTCOME  MESSAGE  RUNTIME (MS)
+───────────────────────────────────────────────────────────────────────────  ───────  ───────  ────────────
+WarrantyEligibilityServiceTest.activeWarrantyIsEligible                      Pass              55          
+WarrantyEligibilityServiceTest.blankSerialAsksForSerial                      Pass              10          
+WarrantyEligibilityServiceTest.bulkRequestsKeepOrder                         Pass              39          
+WarrantyEligibilityServiceTest.claimedWarrantyIsNotEligible                  Pass              43          
+WarrantyEligibilityServiceTest.expiredStatusIsNotEligibleEvenWithFutureDate  Pass              45          
+WarrantyEligibilityServiceTest.nullDateIsTreatedAsExpired                    Pass              14          
+WarrantyEligibilityServiceTest.pastExpiryDateIsNotEligible                   Pass              45          
+WarrantyEligibilityServiceTest.serialMatchIgnoresCaseAndSpaces               Pass              40          
+WarrantyEligibilityServiceTest.unknownSerialIsNotFound                       Pass              44          
+
+
+=== Apex Code Coverage by Class
+CLASSES                     PERCENT  UNCOVERED LINES
+──────────────────────────  ───────  ───────────────
+WarrantyEligibilityService  100%                    
+
+
+=== Test Setup Time by Test Class for Run 707gK00001AkXCv
+TEST SETUP METHOD NAME                   SETUP TIME
+───────────────────────────────────────  ──────────
+WarrantyEligibilityServiceTest.makeData  178       
+
+
+=== Test Summary
+NAME                 VALUE                                 
+───────────────────  ──────────────────────────────────────
+Outcome              Passed                                
+Tests Ran            10                                    
+Pass Rate            100%                                  
+Fail Rate            0%                                    
+Skip Rate            0%                                    
+Test Run Id          707gK00001AkXCv                       
+Test Setup Time      178 ms                                
+Test Execution Time  335 ms                                
+Test Total Time      513 ms                                
+Org Id               00DgK00000hq24zUAA                    
+Username             ayan.rahat.8a34aca1eaef@agentforce.com
+Org Wide Coverage    100%                                  
+
