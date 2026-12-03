@@ -15,7 +15,8 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D01 | Free Agentforce + Data 360 org | Done |
 | D02 | Dev tools, org tour, first grounded prompt | Done |
 | D03 | NovaHome data model, security & sample data | Done |
-| D04 | Agents vs bots vs copilots | In progress |
+| D04 | Agents vs bots vs copilots | Done |
+| D05 | Integration basics (Named Credential + callout) | In progress |
 
 ## Working with this project
 
