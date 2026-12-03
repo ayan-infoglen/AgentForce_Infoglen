@@ -10,6 +10,8 @@
 | Tabs | `tabs/` | Lets users open the objects from the App Launcher |
 | **NovaHome Agent Access** | `permissionsets/NovaHome_Agent_Access…` | **Read-only** object + field access (FLS). Agents act as their running user, so this is what the agent will be allowed to see |
 | **NovaHome Admin** | `permissionsets/NovaHome_Admin…` | Full access for you. New fields deployed by CLI are hidden even from admins until a permission set grants field access |
+| **NovaHome Test User UI** | `permissionsets/NovaHome_Test_User_UI…` | *Lightning Experience User* + the NovaHome app, for human test users only. The **Minimum Access** profile has no Lightning permission, so without this the test user lands in Salesforce Classic. Kept separate so the agent's permission set stays minimal |
+| **NovaHome** Lightning app | `applications/NovaHome.app-meta.xml` | One app with Contacts, Warranties, Shipments, Loyalty Members. A Lightning user needs at least one app they're allowed to open |
 | 50 sample records | `data/d03/` | 10 Contacts (`@novahome.test`), 15 Warranties, 10 Loyalty Members, 15 Shipments, linked with `@ContactRefN` references |
 
 Sharing (org-wide default) on all three objects is **Public Read Only**, so the restricted-user test is about *object/field permissions*, not sharing.
@@ -37,8 +39,10 @@ If step 3 fails halfway, delete the records it created (App Launcher → each ob
    (Developer Edition has only a couple of spare Salesforce licences; if none are left, use **Salesforce Platform** + **Minimum Access - Salesforce**.)
 2. Setup → **Login Access Policies** → tick *Administrators Can Log in as Any User* → Save.
 3. Setup → Users → the new user → **Login**. App Launcher → search "Warranties" → **nothing found**. Screenshot → `restricted-before.png`. Log out.
-4. Assign **NovaHome Agent Access** to that user (user → Permission Set Assignments → Edit Assignments).
-5. Log in as them again → open **Warranties** → records visible, but **no New/Edit buttons** (read-only). Screenshot → `restricted-after.png`.
+4. Assign **NovaHome Agent Access** + **NovaHome Test User UI** to that user (user → Permission Set Assignments → Edit Assignments).
+5. Log in as them again → **NovaHome** app → **Warranties** → records visible, but **no New/Edit buttons** (read-only). Screenshot → `restricted-after.png`.
+
+Lesson learned: *Agent Access* alone did give the data (checked: Test User has read, not edit, on Warranty records). It looked "missing" because the Minimum Access profile has no **Lightning Experience User** permission, so the user was in Classic. Data access and UI access are separate permissions.
 
 ## Checklist
 - [x] Metadata deployed (29/29 components)

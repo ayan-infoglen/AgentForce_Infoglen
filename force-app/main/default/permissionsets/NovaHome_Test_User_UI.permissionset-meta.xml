@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>NovaHome</application>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <description>For human test users only: Lightning Experience + the NovaHome app. Data access comes from NovaHome Agent Access, which stays minimal for the agent user.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>NovaHome Test User UI</label>
+    <tabSettings>
+        <tab>standard-Contact</tab>
+        <visibility>Visible</visibility>
+    </tabSettings>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>LightningExperienceUser</name>
+    </userPermissions>
+</PermissionSet>
