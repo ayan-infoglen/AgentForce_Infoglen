@@ -21,6 +21,8 @@
 | `scripts/apex/d05-callout.apex` | Anonymous Apex: `GET callout:JSONPlaceholder/users/1` and print name, email, city |
 
 ## Result
+![Named Credential JSONPlaceholder in Setup](named-credential.png)
+
 See [callout-output.txt](callout-output.txt): **HTTP 200**, user *Leanne Graham*, *Sincere@april.biz*, *Gwenborough*.
 
 ## Lessons
@@ -30,7 +32,6 @@ See [callout-output.txt](callout-output.txt): **HTTP 200**, user *Leanne Graham*
 ## Try it yourself (5 min, for understanding)
 1. Setup → **Named Credentials** → open *JSONPlaceholder* and the *JSONPlaceholder EC* External Credential; look at the URL and the principal.
 2. In VS Code open `scripts/apex/d05-callout.apex`, change `/users/1` to `/users/3`, then right-click → **SFDX: Execute Anonymous Apex with Editor Contents** (or run the `sf apex run` command at the top of the file).
-3. Optional screenshot of the output → `callout.png`.
 
 ## Done when
 - [x] External + Named Credential created
