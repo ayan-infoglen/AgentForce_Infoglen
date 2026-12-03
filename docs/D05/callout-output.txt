@@ -1,0 +1,7 @@
+$ sf apex run --file scripts/apex/d05-callout.apex --target-org novahome
+Compiled successfully.
+Executed successfully.
+DEBUG | STATUS: 200
+DEBUG | NAME: Leanne Graham
+DEBUG | EMAIL: Sincere@april.biz
+DEBUG | CITY: Gwenborough

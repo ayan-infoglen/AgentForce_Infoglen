@@ -18,6 +18,14 @@
         <name>CustomTab</name>
     </types>
     <types>
+        <members>JSONPlaceholder_EC</members>
+        <name>ExternalCredential</name>
+    </types>
+    <types>
+        <members>JSONPlaceholder</members>
+        <name>NamedCredential</name>
+    </types>
+    <types>
         <members>NovaHome_Agent_Access</members>
         <members>NovaHome_Admin</members>
         <members>NovaHome_Test_User_UI</members>

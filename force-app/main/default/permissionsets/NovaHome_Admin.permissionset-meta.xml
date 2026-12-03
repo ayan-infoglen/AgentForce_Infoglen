@@ -5,6 +5,10 @@
         <visible>true</visible>
     </applicationVisibilities>
     <description>Full create/edit access to NovaHome objects and fields for the builder (you). Needed to load sample data.</description>
+    <externalCredentialPrincipalAccesses>
+        <enabled>true</enabled>
+        <externalCredentialPrincipal>JSONPlaceholder_EC-DefaultGroup</externalCredentialPrincipal>
+    </externalCredentialPrincipalAccesses>
     <fieldPermissions>
         <editable>true</editable>
         <field>Loyalty_Member__c.Contact__c</field>

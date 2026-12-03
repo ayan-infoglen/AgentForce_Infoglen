@@ -16,7 +16,7 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D02 | Dev tools, org tour, first grounded prompt | Done |
 | D03 | NovaHome data model, security & sample data | Done |
 | D04 | Agents vs bots vs copilots | Done |
-| D05 | Integration basics (Named Credential + callout) | In progress |
+| D05 | Integration basics (Named Credential + callout) | Done |
 
 ## Working with this project
 
