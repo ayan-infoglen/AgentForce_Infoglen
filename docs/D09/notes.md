@@ -30,6 +30,10 @@
   - same order + another customer's email → **not found**
   - `NH-SN-20037` → **eligible**, FrostMax 500 Refrigerator, under warranty until 29 Oct 2027
 
+Flow Builder **Debug** with `NH-ORD-10002` + `priya.sharma@novahome.test`: Customer found? → Yes → Get Shipment → Order found? → *Shipment_Exists*:
+
+![Flow debug run](flow-debug.png)
+
 ## Lesson
 `Limits.getQueries()` must be read **before** `Test.stopTest()`: `stopTest()` resets the governor-limit counters, so a check after it always sees 0 (the first deploy failed on exactly this).
 
