@@ -41,9 +41,9 @@ If step 3 fails halfway, delete the records it created (App Launcher → each ob
 5. Log in as them again → open **Warranties** → records visible, but **no New/Edit buttons** (read-only). Screenshot → `restricted-after.png`.
 
 ## Checklist
-- [ ] Metadata deployed
-- [ ] NovaHome Admin assigned to me
-- [ ] 50 records imported and query checked
-- [ ] Validation rule tried: edit a Warranty, set Expiry before Purchase → error shown
+- [x] Metadata deployed (29/29 components)
+- [x] NovaHome Admin assigned to me
+- [x] 50 records imported and checked: 10 Contacts, 15 Warranties (11 Active, 2 Expired, 2 Claimed), 10 Loyalty Members, 15 Shipments
+- [x] Validation rule tried: expiry before purchase → "Expiry Date must be after Purchase Date." (record blocked)
 - [ ] `restricted-before.png` and `restricted-after.png` added here
 - [ ] Committed + pushed, D03 marked **Done** in the Google Sheet
