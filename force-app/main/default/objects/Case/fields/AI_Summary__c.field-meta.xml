@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AI_Summary__c</fullName>
+    <description>D11: short AI-generated summary of the case, written by the "Case Summary" prompt template (Prompt Builder, Field Generation).</description>
+    <inlineHelpText>Click the sparkle button to let Einstein draft a summary from the case details, then review it before saving.</inlineHelpText>
+    <label>AI Summary</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

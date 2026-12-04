@@ -7,6 +7,11 @@
     <description>Read-only access to NovaHome data. Assign to the agent's running user (and to test users). Agents can only see what their running user can see.</description>
     <fieldPermissions>
         <editable>false</editable>
+        <field>Case.AI_Summary__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>false</editable>
         <field>Loyalty_Member__c.Contact__c</field>
         <readable>true</readable>
     </fieldPermissions>

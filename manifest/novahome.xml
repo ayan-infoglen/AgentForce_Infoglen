@@ -32,6 +32,14 @@
         <name>Flow</name>
     </types>
     <types>
+        <members>Case.AI_Summary__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Case_Summary</members>
+        <name>GenAiPromptTemplate</name>
+    </types>
+    <types>
         <members>JSONPlaceholder</members>
         <name>NamedCredential</name>
     </types>

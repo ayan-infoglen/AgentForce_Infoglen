@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPromptTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <activeVersionIdentifier>rKlN5I9cIBizzEv++gRXgcR6LWfl4ajoSehgHkwS6fc=_1</activeVersionIdentifier>
+    <description>D11: Field Generation template that writes a short summary of a NovaHome support case into Case.AI_Summary__c, grounded on the case fields.</description>
+    <developerName>Case_Summary</developerName>
+    <masterLabel>Case Summary</masterLabel>
+    <overridable>false</overridable>
+    <relatedEntity>Case</relatedEntity>
+    <relatedField>Case.AI_Summary__c</relatedField>
+    <templateVersions>
+        <content>You are a support team lead at NovaHome, an appliance retailer. Write a summary of the customer support case below for a service agent who is about to pick it up.
+
+Case details:
+- Subject: {!$Input:Case.Subject}
+- Description: {!$Input:Case.Description}
+- Status: {!$Input:Case.Status}
+- Priority: {!$Input:Case.Priority}
+- Origin: {!$Input:Case.Origin}
+- Customer: {!$Input:Case.Contact.Name}
+
+Instructions:
+- Write at most 3 short sentences in plain English.
+- Sentence 1: what the customer&apos;s problem is (product and symptom).
+- Sentence 2: current status and priority, and anything already tried.
+- Sentence 3: the recommended next step for the agent.
+- Use only the information above. Do not invent order numbers, dates, serial numbers or warranty details. If something is not given, do not mention it.
+- Do not include the customer&apos;s email address or phone number.
+</content>
+        <inputs>
+            <apiName>RelatedEntity</apiName>
+            <definition>SOBJECT://Case</definition>
+            <masterLabel>Case</masterLabel>
+            <referenceName>Input:Case</referenceName>
+            <required>true</required>
+        </inputs>
+        <isCitationEnabled>false</isCitationEnabled>
+        <primaryModel>sfdc_ai__DefaultGPT41</primaryModel>
+        <status>Published</status>
+        <versionIdentifier>rKlN5I9cIBizzEv++gRXgcR6LWfl4ajoSehgHkwS6fc=_1</versionIdentifier>
+    </templateVersions>
+    <type>einstein_gpt__fieldCompletion</type>
+    <visibility>Global</visibility>
+</GenAiPromptTemplate>
