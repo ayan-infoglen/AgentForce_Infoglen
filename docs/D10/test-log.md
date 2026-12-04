@@ -25,6 +25,12 @@ Use the **special org** the badge gives you (sign up from the unit), not your No
 | Serial | `NH-SN-20222` | Expired: HeatWave Oven H60, ended 24 Sep 2026, paid repair available |
 | Serial | `NH-SN-99999` | Not found: ask to check the number |
 
+## Fix during testing: private contacts
+**Symptom:** test #1 called `get_order_status` correctly, but the Flow returned `found=false`, although the same Flow returns *Shipped* when run as the admin.
+**Cause:** the sample contacts had **no Account**. In Salesforce a contact without an Account is a *private contact*: only its owner and admins can see it. The agent runs as its own user, so *Get Contact by Email* found nothing. (Checked with `UserRecordAccess`: agent user could read the Shipment but **not** Priya's Contact.)
+**Fix:** created Account **NovaHome Retail Customers** and linked all 10 sample contacts to it (Account sharing is Public Read/Write, so the contacts became visible). `data/d03/` now imports the Account first, so a fresh load doesn't repeat the problem.
+**Lesson:** an agent action that works for the admin can still fail for the agent: always test as the agent's running user (D03's lesson again, now on record sharing instead of object permissions).
+
 ## 15-utterance test (run in Preview, press ↻ before each row)
 Open Setup → Agentforce Agents → **NovaHome Service Agent** → Preview. Fill in **Actual subagent** from the trace and mark Pass/Fail. Target **≥12/15**.
 

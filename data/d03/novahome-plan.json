@@ -1,8 +1,16 @@
 [
   {
-    "sobject": "Contact",
+    "sobject": "Account",
     "saveRefs": true,
     "resolveRefs": false,
+    "files": [
+      "Account.json"
+    ]
+  },
+  {
+    "sobject": "Contact",
+    "saveRefs": true,
+    "resolveRefs": true,
     "files": [
       "Contact.json"
     ]

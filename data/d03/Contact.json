@@ -10,7 +10,8 @@
       "Email": "priya.sharma@novahome.test",
       "Phone": "+91 98200 11001",
       "MailingCity": "Mumbai",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -22,7 +23,8 @@
       "Email": "arjun.mehta@novahome.test",
       "Phone": "+91 98200 11002",
       "MailingCity": "Pune",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -34,7 +36,8 @@
       "Email": "sara.khan@novahome.test",
       "Phone": "+91 98200 11003",
       "MailingCity": "Delhi",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -46,7 +49,8 @@
       "Email": "rahul.verma@novahome.test",
       "Phone": "+91 98200 11004",
       "MailingCity": "Bengaluru",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -58,7 +62,8 @@
       "Email": "neha.iyer@novahome.test",
       "Phone": "+91 98200 11005",
       "MailingCity": "Chennai",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -70,7 +75,8 @@
       "Email": "imran.qureshi@novahome.test",
       "Phone": "+91 98200 11006",
       "MailingCity": "Hyderabad",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -82,7 +88,8 @@
       "Email": "emily.carter@novahome.test",
       "Phone": "+1 415 555 0107",
       "MailingCity": "San Francisco",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -94,7 +101,8 @@
       "Email": "james.wilson@novahome.test",
       "Phone": "+1 212 555 0108",
       "MailingCity": "New York",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -106,7 +114,8 @@
       "Email": "aisha.rahman@novahome.test",
       "Phone": "+44 20 7946 0109",
       "MailingCity": "London",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     },
     {
       "attributes": {
@@ -118,7 +127,8 @@
       "Email": "daniel.lopez@novahome.test",
       "Phone": "+1 512 555 0110",
       "MailingCity": "Austin",
-      "Description": "NovaHome sample customer (D03)"
+      "Description": "NovaHome sample customer (D03)",
+      "AccountId": "@AccountRef1"
     }
   ]
 }

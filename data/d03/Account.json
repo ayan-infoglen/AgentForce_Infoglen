@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "attributes": {
+        "type": "Account",
+        "referenceId": "AccountRef1"
+      },
+      "Name": "NovaHome Retail Customers",
+      "Description": "Holds the NovaHome sample customers (D03). Contacts without an Account are private to their owner, so agents could not see them."
+    }
+  ]
+}
