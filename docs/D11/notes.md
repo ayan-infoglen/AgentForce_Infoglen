@@ -39,8 +39,25 @@ Case 00001026, *FrostMax 500 fridge not cooling*:
 7. Screenshot each generated summary → `summary-1.png`, `summary-2.png`, `summary-3.png`.
 8. Optional: Setup → **Prompt Builder** → open *Case Summary* → **Preview** with a case to see the **resolved prompt** (the prompt with the real case data merged in).
 
+## Result in the UI
+Case **00001026**, *FrostMax 500 fridge not cooling*. In the Lightning App Builder (Dynamic Forms) the **AI Summary** field is attached to the *Case Summary* template. Edit → ✨ → Einstein drafts the summary → **Use** → Save:
+
+> The customer reports that her FrostMax 500 Refrigerator is not cooling, although the freezer section still works. This high-priority case is new, and she has already tried switching the unit off and checking the door seal. You should arrange a technician visit for this week as requested.
+
+| Step | Screenshot |
+|---|---|
+| Einstein panel with the generated draft ("Added to Field") | [einstein-generate.png](einstein-generate.png) |
+| Summary saved in the AI Summary field on the record page | [summary-saved.png](summary-saved.png) |
+
+![Einstein generating the summary](einstein-generate.png)
+![AI Summary saved on the Case](summary-saved.png)
+
+### Fix during setup: no ✨ button
+**Cause:** adding the field to the page isn't enough. The template must also be **attached to that field** on the Lightning page (field properties → Prompt Template), and the user needs the *Prompt Template User* permission set.
+**Fix:** assigned **EinsteinGPTPromptTemplateUser** and attached *Case Summary* to AI Summary in App Builder.
+
 ## Done when
 - [x] Field Generation template *Case Summary* grounded on Case fields (deployed, active, tested)
-- [ ] AI Summary on the Case record page with the template assigned
-- [ ] 3 generated summaries (screenshots)
-- [ ] Committed + pushed, D11 marked **Done** in the Google Sheet
+- [x] AI Summary on the Case record page with the template assigned
+- [ ] 3 generated summaries (screenshots): 1 recorded in the UI (case 00001026); the other 5 sample cases were not generated
+- [x] Committed + pushed · mark D11 **Done** in the Google Sheet

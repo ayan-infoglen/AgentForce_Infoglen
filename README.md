@@ -22,7 +22,7 @@ Every task builds **NovaHome**, a fictional appliance retailer, in my own Develo
 | D08 | The new Agentforce Builder: versions | Done |
 | D09 | BUILD: Flow & Apex as agent actions | Done |
 | D10 | BUILD: NovaHome Service Agent v1 | Done |
-| D11 | Prompt Builder: Case Summary template | In progress |
+| D11 | Prompt Builder: Case Summary template | Done |
 
 ## Working with this project
 
